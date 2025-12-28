@@ -2,6 +2,8 @@
 
 This application allows users to upload images of beverage labels and check their compliance with [TTB labeling requirements](https://www.ttb.gov/regulated-commodities/labeling/labeling-resources). Images are analyzed using the Google Generative AI API and government warning text is extracted and verified against TTB standards. Users can upload single or multiple images for batch processing.
 
+The deployed app can be found [here](https://ttb-label-app.pages.dev/).
+
 ## Setup & Usage
 
 After cloning the repository, run the following commands to set up the project:
