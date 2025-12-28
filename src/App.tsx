@@ -1,4 +1,4 @@
-import { useState, ChangeEvent } from "react";
+import { useState, type ChangeEvent } from "react";
 import { GoogleGenerativeAI } from "@google/generative-ai";
 import { distance } from "fastest-levenshtein";
 
